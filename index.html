@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080d16">
+  <meta name="description" content="Xerces In Bloom — official artist website. Music, visuals and other fragments from the dark.">
+  <title>Xerces In Bloom — Official</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#080d16;--ink:#e8edf5;--muted:#9aa8ba;--blue:#9db6d5;--line:rgba(191,211,235,.18);--panel:rgba(12,20,33,.72)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:Manrope,Arial,sans-serif;overflow-x:hidden}
+    body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:5;opacity:.12;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.22'/%3E%3C/svg%3E")}
+    a{color:inherit;text-decoration:none}.mono,.eyebrow,.nav a,.small-label{font-family:"DM Mono",monospace;text-transform:uppercase;letter-spacing:.16em}
+    .nav{position:absolute;z-index:10;top:0;left:0;width:100%;display:flex;align-items:center;justify-content:space-between;padding:28px 6vw;border-bottom:1px solid var(--line);background:linear-gradient(180deg,rgba(4,8,15,.55),transparent)}
+    .brand{font-size:12px;letter-spacing:.22em;font-weight:600}.nav-links{display:flex;gap:30px}.nav a{font-size:10px;color:#c2ccda;transition:color .2s}.nav a:hover{color:white}
+    .hero{min-height:100svh;position:relative;display:flex;align-items:center;padding:130px 10vw 90px;overflow:hidden;background:radial-gradient(ellipse at 70% 45%,rgba(49,83,124,.28),transparent 42%),linear-gradient(110deg,#080d16 8%,#101c2c 54%,#080d16 100%)}
+    .hero:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(5,9,16,.95) 0%,rgba(5,9,16,.64) 48%,rgba(5,9,16,.18) 100%),url("https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=2200&q=85") center/cover;opacity:.5;mix-blend-mode:screen}
+    .hero:after{content:"";position:absolute;width:52vw;height:52vw;right:-8vw;top:14%;border:1px solid rgba(180,204,235,.16);border-radius:50%;box-shadow:0 0 100px rgba(75,112,158,.12),inset 0 0 100px rgba(75,112,158,.08)}
+    .hero-content{position:relative;z-index:2;max-width:850px}.eyebrow{font-size:10px;color:var(--blue);margin-bottom:28px}.hero h1{font-size:clamp(48px,9vw,118px);line-height:.91;letter-spacing:-.075em;font-weight:300;margin:0 0 28px}.hero h1 span{display:block;color:#b7c7da}.hero-copy{font-size:14px;line-height:1.9;color:#b0bdcc;max-width:440px;margin-bottom:36px}.actions{display:flex;gap:14px;flex-wrap:wrap}.button{display:inline-flex;align-items:center;justify-content:center;border:1px solid rgba(202,220,244,.42);padding:14px 21px;font:10px "DM Mono",monospace;letter-spacing:.16em;text-transform:uppercase;transition:.25s}.button.primary{background:#dce7f3;color:#101927;border-color:#dce7f3}.button:hover{transform:translateY(-3px);background:#fff;color:#101927;border-color:#fff}
+    .hero-mark{position:absolute;right:14%;bottom:13%;z-index:2;color:rgba(205,220,239,.6);font:10px "DM Mono",monospace;letter-spacing:.2em;writing-mode:vertical-rl}
+    section{padding:110px 10vw;position:relative}.section-head{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:42px}.section-head h2{font-size:clamp(32px,5vw,58px);font-weight:300;letter-spacing:-.06em;margin:10px 0 0}.section-head p{color:var(--muted);font-size:12px;line-height:1.8;max-width:300px;margin:0}.eyebrow{margin:0}
+    .music{background:linear-gradient(180deg,#0a111d,#0b1421)}.release-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.release{border:1px solid var(--line);background:var(--panel);padding:14px;transition:.3s}.release:hover{transform:translateY(-5px);border-color:rgba(190,214,243,.45)}.cover{aspect-ratio:1/1;background:radial-gradient(circle at 50% 35%,#526a86,#17283b 48%,#080d16 78%);position:relative;overflow:hidden;display:grid;place-items:center}.cover:before{content:"";position:absolute;width:65%;height:65%;border:1px solid rgba(230,240,255,.4);border-radius:50%;box-shadow:0 0 45px rgba(164,194,229,.2)}.cover:after{content:"";position:absolute;inset:0;background:linear-gradient(145deg,transparent,rgba(3,7,13,.65))}.cover .cover-title{z-index:1;font:10px "DM Mono",monospace;letter-spacing:.22em;text-align:center;color:#edf4fc}.release:nth-child(2) .cover{background:radial-gradient(ellipse at 50% 30%,#53647b,#1c293b 44%,#080d16 80%)}.release:nth-child(3) .cover{background:radial-gradient(ellipse at 40% 60%,#405b6c,#14212e 50%,#080d16 80%)}.release-info{padding:18px 4px 5px}.release-info h3{font-size:16px;font-weight:500;margin:0 0 7px}.release-info p{font:10px "DM Mono",monospace;letter-spacing:.13em;color:var(--muted);margin:0}
+    .visuals{background:#080d16}.visual-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:18px}.visual-tile{min-height:340px;position:relative;overflow:hidden;border:1px solid var(--line);background:linear-gradient(145deg,#1c3046,#090f19)}.visual-tile:first-child{background:linear-gradient(0deg,rgba(4,8,14,.65),transparent),url("https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=1200&q=85") center/cover}.visual-tile:last-child{background:linear-gradient(0deg,rgba(4,8,14,.65),transparent),url("https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=1000&q=85") center/cover}.tile-caption{position:absolute;bottom:24px;left:26px}.tile-caption .eyebrow{margin-bottom:8px}.tile-caption h3{font-size:24px;font-weight:300;margin:0}
+    .about{background:linear-gradient(180deg,#0b1421,#080d16)}.about-inner{display:grid;grid-template-columns:1fr 1fr;gap:9vw;align-items:center}.about-visual{min-height:420px;border:1px solid var(--line);background:radial-gradient(ellipse at 50% 48%,rgba(118,153,191,.38),transparent 34%),linear-gradient(140deg,#1a2c40,#080d16);position:relative;display:grid;place-items:center}.orbit{width:230px;height:230px;border:1px solid rgba(197,216,239,.42);border-radius:50%;position:relative}.orbit:before,.orbit:after{content:"";position:absolute;border:1px solid rgba(197,216,239,.2);border-radius:50%;inset:22px;transform:rotate(55deg) scaleX(.42)}.orbit:after{transform:rotate(-55deg) scaleX(.42)}.about-copy h2{font-size:clamp(34px,5vw,60px);font-weight:300;letter-spacing:-.06em;line-height:1.05;margin:16px 0 24px}.about-copy p{font-size:13px;color:#aebaca;line-height:2;max-width:520px}
+    .contact{padding-top:90px;padding-bottom:70px;text-align:center;background:#070b12}.contact h2{font-size:clamp(38px,7vw,78px);font-weight:300;letter-spacing:-.07em;margin:14px 0 22px}.contact p{color:var(--muted);font-size:13px;margin:0 0 30px}.socials{display:flex;justify-content:center;gap:24px;flex-wrap:wrap;margin-top:36px}.socials a{font:10px "DM Mono",monospace;letter-spacing:.14em;color:#b7c5d7;border-bottom:1px solid var(--line);padding-bottom:7px}.footer{border-top:1px solid var(--line);padding:22px 6vw;display:flex;justify-content:space-between;color:#78889c;font:9px "DM Mono",monospace;letter-spacing:.12em;text-transform:uppercase}
+    @media(max-width:760px){.nav{padding:22px 6vw}.nav-links{gap:13px}.nav-links a{font-size:8px}.brand{font-size:10px}.hero{padding:130px 7vw 80px}.hero:after{width:90vw;height:90vw;right:-40vw;top:25%}.hero-mark{right:7%;bottom:8%}section{padding:78px 7vw}.section-head{display:block}.section-head p{margin-top:18px}.release-grid{grid-template-columns:1fr 1fr}.release:last-child{grid-column:1/-1}.visual-grid,.about-inner{grid-template-columns:1fr}.visual-tile{min-height:280px}.about-visual{min-height:320px}.footer{gap:15px;flex-direction:column;text-align:center}}
+    @media(max-width:420px){.nav-links{gap:9px}.nav-links a{letter-spacing:.08em}.release-grid{grid-template-columns:1fr}.release:last-child{grid-column:auto}}
+  </style>
+</head>
+<body>
+  <nav class="nav">
+    <a class="brand" href="#home">XIB / XERCES IN BLOOM</a>
+    <div class="nav-links">
+      <a href="#music">Music</a><a href="#visuals">Visuals</a><a href="#about">About</a><a href="#contact">Contact</a>
+    </div>
+  </nav>
+
+  <main>
+    <header class="hero" id="home">
+      <div class="hero-content">
+        <p class="eyebrow">Independent artist · Mexico</p>
+        <h1>XERCES <span>IN BLOOM</span></h1>
+        <p class="hero-copy">A collection of sounds, images and fragments from somewhere between longing and the unknown.</p>
+        <div class="actions">
+          <a class="button primary" href="#music">Explore the music</a>
+          <a class="button" href="#about">Enter the world of XIB</a>
+        </div>
+      </div>
+      <div class="hero-mark">A WORLD IN BLUE / EST. XIB</div>
+    </header>
+
+    <section class="music" id="music">
+      <div class="section-head">
+        <div><p class="eyebrow">01 / Selected works</p><h2>Music & releases</h2></div>
+        <p>Records, songs and unfinished worlds. The discography will grow here as each release finds its place.</p>
+      </div>
+      <div class="release-grid">
+        <article class="release"><div class="cover"><span class="cover-title">MY BLUE BONI</span></div><div class="release-info"><h3>My Blue Boni</h3><p>EP · RELEASED</p></div></article>
+        <article class="release"><div class="cover"><span class="cover-title">MIDNIGHT<br>BODY LANGUAGE</span></div><div class="release-info"><h3>Midnight Body Language</h3><p>ALBUM · IN DEVELOPMENT</p></div></article>
+        <article class="release"><div class="cover"><span class="cover-title">A PLACE WHERE<br>THE GHOSTS DON'T SLEEP</span></div><div class="release-info"><h3>A Place Where The Ghosts Don’t Sleep</h3><p>PROJECT · IN DEVELOPMENT</p></div></article>
+      </div>
+    </section>
+
+    <section class="visuals" id="visuals">
+      <div class="section-head">
+        <div><p class="eyebrow">02 / Image archive</p><h2>Visual fragments</h2></div>
+        <p>Still frames, artwork, photographs and small pieces of the XIB universe.</p>
+      </div>
+      <div class="visual-grid">
+        <div class="visual-tile"><div class="tile-caption"><p class="eyebrow">Atmosphere / 001</p><h3>Somewhere in the blue</h3></div></div>
+        <div class="visual-tile"><div class="tile-caption"><p class="eyebrow">Botanical study / 002</p><h3>Things that bloom in darkness</h3></div></div>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <div class="about-inner">
+        <div class="about-visual" aria-hidden="true"><div class="orbit"></div></div>
+        <div class="about-copy"><p class="eyebrow">03 / The artist</p><h2>An ever-changing<br>state of bloom.</h2><p>Xerces In Bloom is an independent musical project shaped by atmosphere, contrast and emotional storytelling. Moving through alternative sounds and nocturnal imagery, XIB builds a world where beauty and unease can exist in the same frame.</p><p>This space is an evolving archive: music, visual work and the ideas that connect them.</p></div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <p class="eyebrow">04 / Stay in touch</p>
+      <h2>Find your way<br>back to the light.</h2>
+      <p>Follow the project and discover new releases.</p>
+      <a class="button primary" href="#socials">Find XIB online</a>
+      <div class="socials" id="socials">
+        <!-- Replace # with your real profile URLs -->
+        <a href="#" aria-label="Spotify">Spotify</a><a href="#" aria-label="Apple Music">Apple Music</a><a href="#" aria-label="Instagram">Instagram</a><a href="#" aria-label="YouTube">YouTube</a>
+      </div>
+    </section>
+  </main>
+  <footer class="footer"><span>© <span id="year"></span> Xerces In Bloom</span><span>Made of shadow & light · XIB</span></footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
